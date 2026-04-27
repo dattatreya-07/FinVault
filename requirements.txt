@@ -1,0 +1,8 @@
+# FinVault Pro — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+oracledb>=1.4.0
+matplotlib>=3.7.0
+scipy>=1.11.0
+reportlab>=4.0.0
+numpy>=1.24.0

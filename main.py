@@ -1,7 +1,4 @@
-"""
-main.py — FinVault Pro entry point
-Title Card → Login/Register → Main App with sidebar navigation
-"""
+
 import tkinter as tk
 from tkinter import ttk, messagebox
 import ui.theme as theme

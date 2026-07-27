@@ -1,3 +1,71 @@
+[FinVaultPro_README.md](https://github.com/user-attachments/files/30432485/FinVaultPro_README.md)[Uplo<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2E29,50:1B4B43,100:23695D&height=180&section=header&text=FinVault%20Pro&fontSize=42&fontColor=E8C468&fontAlignY=42&desc=Advanced%20Financial%20Systems%20Ecosystem&descAlignY=62&descColor=D8E8E3" width="100%"/>
+
+<img src="https://img.shields.io/badge/Python-1B4B43?style=for-the-badge&logo=python&logoColor=E8C468" />
+<img src="https://img.shields.io/badge/Tkinter-1B4B43?style=for-the-badge&logo=python&logoColor=E8C468" />
+<img src="https://img.shields.io/badge/Oracle_21c_XE-1B4B43?style=for-the-badge&logo=oracle&logoColor=E8C468" />
+<img src="https://img.shields.io/badge/ReportLab-1B4B43?style=for-the-badge&logo=adobeacrobatreader&logoColor=E8C468" />
+
+</div>
+
+## 📈 Overview
+
+**FinVault Pro** is a 13-tab desktop trading and personal-finance platform built to bridge software engineering with applied quantitative finance. It combines portfolio tracking, options pricing, technical analysis, and automated reporting into a single Oracle-backed desktop application.
+
+## ✨ Key Features
+
+| Module | Description |
+|---|---|
+| 💰 **Financial Scoring Engine** | 9-rule recommendation engine that scores a user's overall financial health |
+| 📊 **Options Pricing** | Black-Scholes model implementation for options valuation |
+| 📉 **Technical Indicators** | RSI, MACD, and Bollinger Bands, with candlestick and chart-pattern visualizations |
+| 📄 **Automated Reporting** | ReportLab-generated PDF financial reports |
+| 🔐 **Security** | SHA-256 password hashing with input validation across all modules |
+| 🎓 **Certification Quiz** | Built-in finance quiz module with auto-generated PDF certificates |
+| 💼 **Portfolio Tracker** | Full holdings and expense tracking system |
+
+## 🏗️ Tech Stack
+
+- **Language:** Python
+- **UI:** Tkinter (desktop GUI)
+- **Database:** Oracle 21c XE (`oracledb`, thin mode)
+- **Reporting:** ReportLab
+- **Security:** SHA-256 hashing, validated input pipelines
+
+## 🗂️ Architecture Notes
+
+- Schema: `C##PROJECT_USER`, DSN `localhost:1521/XE` (or `XEPDB1`)
+- Bind variables use tuple format (required by `oracledb`, not integer-keyed dicts)
+- Three additional Oracle tables added in v2.0.1 to support the scoring and recommendation engine
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repository
+git clone https://github.com/dattatreya-07/FinVaultPro.git
+cd FinVaultPro
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Configure Oracle DSN in config file, then run
+python main.py
+```
+
+## 📌 Roadmap
+
+- [ ] Web-based companion dashboard
+- [ ] Live market data feed integration
+- [ ] Export to Excel alongside PDF reports
+
+---
+
+<div align="center">
+<sub>Built by <a href="https://www.linkedin.com/in/dattatreya-mk">Dattatreya M K</a> — Aspiring Fintech Analyst</sub>
+</div>
+ading FinVaultPro_README.md…]()
+
 # FinVault Pro — Setup & Run Guide
 
 ## Prerequisites
